@@ -42,4 +42,4 @@ testem.log
 Thumbs.db
 
 # Publication files, full version.
-/related_files/publication/*.tar.gz
+/related-files/publication/*.tar.gz

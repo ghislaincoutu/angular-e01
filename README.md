@@ -1,4 +1,5 @@
 # angular-e01 &mdash; Programmation d'un document Web avec Angular
+<img src="related-files/medias/angular-e01.png" alt="Aperçu de l’interface" style="max-width:1000px;">
 
 ## Démonstration
 https://ghislaincoutu.ca/d002/angular-e01
